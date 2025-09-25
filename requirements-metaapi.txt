@@ -1,0 +1,34 @@
+# MetaAPI Trading Bot Requirements
+# Core dependencies for MetaAPI integration
+
+# MetaAPI SDK
+metaapi-cloud-sdk>=29.0.0
+
+# Data processing
+numpy>=1.21.0
+pandas>=1.3.0
+
+# Web framework
+streamlit>=1.28.0
+plotly>=5.0.0
+streamlit-plotly-events>=0.0.6
+
+# Environment and configuration
+python-dotenv>=0.19.0
+PyYAML>=6.0
+
+# HTTP requests
+requests>=2.25.0
+
+# Date/time handling
+python-dateutil>=2.8.0
+pytz>=2021.1
+
+# Financial data
+yfinance>=0.2.0
+
+# Async support
+asyncio-mqtt>=0.11.0; python_version >= "3.7"
+
+# Optional: For enhanced logging
+colorlog>=6.0.0

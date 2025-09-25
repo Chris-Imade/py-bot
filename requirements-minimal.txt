@@ -1,0 +1,26 @@
+# ============================================================================
+# MINIMAL REQUIREMENTS FOR DASHBOARD TESTING
+# ============================================================================
+# Use this file first to test the dashboard functionality
+# Install with: pip install -r requirements-minimal.txt
+# ============================================================================
+
+# CORE DATA PROCESSING
+pandas>=2.0.0,<2.3.0
+numpy>=1.25.0,<1.27.0
+yfinance>=0.2.18,<0.3.0
+PyYAML>=6.0,<7.0
+python-dotenv>=1.0.0,<2.0.0
+requests>=2.31.0,<3.0.0
+
+# DASHBOARD & VISUALIZATION
+streamlit>=1.28.0,<2.0.0
+plotly>=5.17.0,<6.0.0
+
+# BASIC UTILITIES
+pytz>=2023.3
+python-dateutil>=2.8.2
+tqdm>=4.65.0
+
+# MATHEMATICAL LIBRARIES (without problematic dependencies)
+scipy>=1.10.0,<1.12.0

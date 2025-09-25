@@ -1,0 +1,19 @@
+# Minimal MetaAPI Requirements
+# Essential packages only - no problematic dependencies
+
+# Core MetaAPI
+metaapi-cloud-sdk
+
+# Environment management
+python-dotenv
+
+# Basic data handling (if pandas fails, we can work without it)
+# pandas
+# numpy
+
+# Web interface (install separately if needed)
+# streamlit
+# plotly
+
+# Async support (usually built-in with Python 3.7+)
+# asyncio is built-in
